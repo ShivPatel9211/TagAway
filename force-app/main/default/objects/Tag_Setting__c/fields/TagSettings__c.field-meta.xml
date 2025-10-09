@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>TagSettings__c</fullName>
+    <deleteConstraint>SetNull</deleteConstraint>
+    <description>This field is added for grouping functionality in further releases.</description>
+    <externalId>false</externalId>
+    <label>TagSettings</label>
+    <referenceTo>Tag_Setting__c</referenceTo>
+    <relationshipLabel>Tag settings</relationshipLabel>
+    <relationshipName>Tag_settings</relationshipName>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Lookup</type>
+</CustomField>

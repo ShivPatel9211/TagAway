@@ -1,0 +1,18 @@
+<template>
+    <lightning-card>
+        <div class="slds-m-around_medium">
+            <template if:true={dataReceived}>
+                <template for:each={tagSettingList} for:item="item">
+                    <c-tag-away-core-u-i
+                        key={item.Id}
+                        object-api-name={objectApiName}
+                        tag-setting-id={item.Id}
+                        target-record-id={targetRecordId}
+                        add-tag={addTag}
+                        remove-tag={removeTag}
+                    ></c-tag-away-core-u-i>
+                </template>
+            </template>
+        </div>
+    </lightning-card>
+</template>

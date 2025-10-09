@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Target_Header_Label__c</fullName>
+    <description>The header for the TagAway Setup component on the Target object.</description>
+    <externalId>false</externalId>
+    <inlineHelpText>Header label for the TagAway Setup on Target object (i.e. header label for Target records)</inlineHelpText>
+    <label>Target Header Label</label>
+    <length>255</length>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

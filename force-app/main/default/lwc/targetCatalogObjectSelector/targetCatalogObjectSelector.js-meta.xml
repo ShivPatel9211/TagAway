@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LightningComponentBundle xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>56.0</apiVersion>
+    <isExposed>true</isExposed>
+    <targets>
+        <target>lightning__FlowScreen</target>
+        <target>lightning__AppPage</target>
+    </targets>
+    <targetConfigs>
+        <targetConfig targets="lightning__FlowScreen">
+            <property name="tagSettingRecordId" label="Record Id" type="String" role="inputOnly"/>
+            <property name="parentObjectType" label="Parent Object Type" type="String" role="inputOnly"/>
+            <property name="selectedObjectName" label="Selected Object" type="String" role="outputOnly"/>
+            <property name="selectedFieldName" label="Selected Field" type="String" role="outputOnly"/>
+            <property name="objectHeader" label="Object Header" type="String" role="outputOnly"/>
+            <property name="itemList" label="Filter Field" type="String" role="outputOnly"/>
+        </targetConfig>
+    </targetConfigs>
+</LightningComponentBundle>

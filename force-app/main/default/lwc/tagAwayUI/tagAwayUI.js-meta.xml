@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LightningComponentBundle xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>54.0</apiVersion>
+    <isExposed>true</isExposed>
+    <masterLabel>TagAwayUI</masterLabel>
+    <description>Lightning Web Component for parent tagging using a predefined set of tags.</description>
+    <targets>
+        <target>lightning__RecordPage</target>
+    </targets>
+        <targetConfigs>
+            <targetConfig targets="lightning__RecordPage">
+                <property name="tagSettingId" type="String" label="Tag Setting ID" default="" description="Enter unique Id of Tag Setting record for this tagging component."/>
+                <property name="targetRecordId" type="String" label="Target Record ID" default="" description="Optional field when adding component to a Lightning record page. Enter unique Id of record to which tags are being added."/>
+                <property name="addTag" type="Boolean" label="Add Tags?" default="true" description="Allow users to add tags with this component."/>
+                <property name="removeTag" type="Boolean" label="Remove Tags?" default="true" description="Allow users to remove (i.e. delete or archive) tags with this component."/>
+            </targetConfig>
+        </targetConfigs>
+</LightningComponentBundle>

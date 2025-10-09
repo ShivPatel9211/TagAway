@@ -1,0 +1,45 @@
+<template>
+    <table class="slds-size--1-of-1 slds-table slds-m-bottom--medium">
+        <tr>
+            <td class="slds-size--1-of-2">
+                <lightning-input class="input-box" label={selectObjectLabel} value={selectedObjectName} disabled="true"></lightning-input>
+            </td>
+            <td class="slds-size--1-of-2">
+                <lightning-combobox  dropdown-alignment="auto" name="selectedField" label={selectFieldLabel} field-level-help={helptextfieldHeader} value={selectedFieldName} options={selectedObjectFields} onchange={onChangeOfDisplayField}></lightning-combobox>
+            </td>
+        </tr>
+        <td class="slds-size--1-of-2">
+            <lightning-input label={objectHeaderLabel} field-level-help={helptextHeaderLabel} value={objectHeader} onchange={handleHeaderChange}></lightning-input>
+        </td>
+    </table>
+    <lightning-input data-id="toggle1" type="toggle" label={filterLabel} onchange={handleToggleTagging} unchecked message-toggle-active="" message-toggle-inactive="" ></lightning-input>
+    <template if:true={toggleTagging}>
+        <lightning-layout multiple-rows>
+            <lightning-layout-item size="3" padding="around-small">
+                <lightning-combobox label={filterLogic} options={filterLogicOptions} value={selectedFilterLogic} onchange={handleFilterLogicChange}></lightning-combobox>
+            </lightning-layout-item>
+        </lightning-layout>
+        <template for:each={filterRecords} for:item="item" for:index="index">
+            <lightning-layout multiple-rows key={item.id}>
+                <lightning-layout-item  class="where-conditon" size="2" padding="around-small">
+                    <h1>{item.condition}</h1>
+                </lightning-layout-item>
+                <lightning-layout-item  size="3" padding="around-small">
+                    <lightning-combobox label={targetCatalogFilterFieldLabel} dropdown-alignment="auto" data-item-id={item.id} options={selectedObjectFields} value={filterSelectedFieldName} onchange={handleFieldChange}></lightning-combobox>
+                </lightning-layout-item>
+                <lightning-layout-item size="3" padding="around-small">
+                    <lightning-combobox label={operator} dropdown-alignment="auto" data-item-id={item.id} options={operatorOption} value={operatorValue} onchange={handleOperatorChange}></lightning-combobox>
+                </lightning-layout-item>
+                <lightning-layout-item size="3" padding="around-small">
+                    <lightning-input label={fieldValueLabel} data-item-id={item.id} onchange={handleValueChange}></lightning-input>
+                </lightning-layout-item>
+                <lightning-layout-item class="add-button" size="1" padding="around-small">
+                    <lightning-icon class="slds-p-top_medium" variant="brand" icon-name="utility:add" onclick={handleAddRow}></lightning-icon>
+                </lightning-layout-item>
+            </lightning-layout>
+        </template>
+        <div class="slds-float_right">
+            <lightning-button label={filterButton} variant="brand" disabled={buttonDisabled} onclick={handleFilterClick}></lightning-button>
+        </div>
+    </template>
+</template>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Target_Object__c</fullName>
+    <description>Text field to store the API name of the Object to be tagged</description>
+    <externalId>false</externalId>
+    <inlineHelpText>Choose the object to be tagged (e.g. Contact)</inlineHelpText>
+    <label>Target Object</label>
+    <length>50</length>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

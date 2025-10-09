@@ -1,0 +1,311 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomLabels xmlns="http://soap.sforce.com/2006/04/metadata">
+    <labels>
+        <fullName>APPLY_FILTER</fullName>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>APPLY FILTER</shortDescription>
+        <value>Apply Filter</value>
+    </labels>
+    <labels>
+        <fullName>CATALOG_HEADER_LABEL</fullName>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>The header for the TagAway Setup component on the Catalog object</shortDescription>
+        <value>Catalog Header Label</value>
+    </labels>
+    <labels>
+        <fullName>CATALOG_OBJECT</fullName>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>CATALOG OBJECT</shortDescription>
+        <value>Catalog Object</value>
+    </labels>
+    <labels>
+        <fullName>CATALOG_OBJECT_DISPLAY_FIELD</fullName>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>store API name of field on Catalog Object that user would like to see as a list</shortDescription>
+        <value>Catalog Object Display Field</value>
+    </labels>
+    <labels>
+        <fullName>CATALOG_OBJECT_FIELD</fullName>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>CATALOG OBJECT FIELD</shortDescription>
+        <value>Catalog Object Field</value>
+    </labels>
+    <labels>
+        <fullName>CATALOG_OBJECT_TEXT</fullName>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>CATALOG OBJECT TEXT</shortDescription>
+        <value>API name of the object that is the source catalog for TagAway (e.g.Contact)</value>
+    </labels>
+    <labels>
+        <fullName>CATALOG_TOGGLE</fullName>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>catalog toggle</shortDescription>
+        <value>Are all Catalog Object records available for tagging?</value>
+    </labels>
+    <labels>
+        <fullName>ERROR_NAME</fullName>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>error</shortDescription>
+        <value>error</value>
+    </labels>
+    <labels>
+        <fullName>FIELD_VALUE</fullName>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>FIELD VALUE</shortDescription>
+        <value>Value</value>
+    </labels>
+    <labels>
+        <fullName>FILTER_FOR_AND</fullName>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>label for filter and</shortDescription>
+        <value>All of these conditions are met</value>
+    </labels>
+    <labels>
+        <fullName>FILTER_FOR_SOME</fullName>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>label for filter some</shortDescription>
+        <value>Some of these conditions are met</value>
+    </labels>
+    <labels>
+        <fullName>FILTER_LOGIC</fullName>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>filter logic</shortDescription>
+        <value>Specify Filter Logic</value>
+    </labels>
+    <labels>
+        <fullName>FILTER_MESSAGE</fullName>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>FILTER MESSAGE</shortDescription>
+        <value>Filter logic applied successfully</value>
+    </labels>
+    <labels>
+        <fullName>FILTER_TITLE</fullName>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>FILTER TITLE</shortDescription>
+        <value>Filter Message</value>
+    </labels>
+    <labels>
+        <fullName>HELPTEXT_CATALOG_HEADER_LABEL</fullName>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>Header label for the TagAway Setup on Catalog object (i.e. header label )</shortDescription>
+        <value>Header label for the TagAway Setup on Catalog object (i.e. header label for Catalog records)</value>
+    </labels>
+    <labels>
+        <fullName>HELPTEXT_CATALOG_OBJECT_DISPLAY_FIELD</fullName>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>Choose a field on Catalog Object that user would like to see as a list value</shortDescription>
+        <value>Choose a field on the Catalog Object that the user would like to see as a dropdown picklist value (eg Name)</value>
+    </labels>
+    <labels>
+        <fullName>HELPTEXT_TARGET_HEADER_LABEL</fullName>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>Header label forTagAway Setup on Target object (i.e. header label for Target rec</shortDescription>
+        <value>Header label forTagAway Setup on Target object (i.e. header label for Target records)</value>
+    </labels>
+    <labels>
+        <fullName>HELPTEXT_TARGET_OBJECT_DISPLAY_FIELD</fullName>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>Choose a field on Target Object that user would like to see as a list value (eg.</shortDescription>
+        <value>Choose a field on the Target Object that the user would like to see as a dropdown picklist value (eg. Name)</value>
+    </labels>
+    <labels>
+        <fullName>JUNCTION_CATALOG_FIELD</fullName>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>comboBoxLabel</shortDescription>
+        <value>Junction&apos;s Catalog Field</value>
+    </labels>
+    <labels>
+        <fullName>JUNCTION_CATALOG_FIELD_HELPTEXT</fullName>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>helptext for Junction Object  tcatalog field combobox</shortDescription>
+        <value>Choose the field on the junction Object that stores the Id of the Catalog Object (e.g. Connect__c)</value>
+    </labels>
+    <labels>
+        <fullName>JUNCTION_FIELD_ERROR</fullName>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>junction field error</shortDescription>
+        <value>Please provide value to all junction fields</value>
+    </labels>
+    <labels>
+        <fullName>JUNCTION_TAG_DATE_FIELD</fullName>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>comboBoxLabel</shortDescription>
+        <value>Junction&apos;s Tag Date Field</value>
+    </labels>
+    <labels>
+        <fullName>JUNCTION_TAG_DATE_FIELD_HELPTEXT</fullName>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>helptext for Junction Object  tag date field combobox</shortDescription>
+        <value>Choose the field on the junction Object that stores the Tag Date of a tag (e.g. Tag_Date__c)</value>
+    </labels>
+    <labels>
+        <fullName>JUNCTION_TAG_SETTING_FIELD</fullName>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>comboBoxLabel</shortDescription>
+        <value>Junction&apos;s Tag Setting Field</value>
+    </labels>
+    <labels>
+        <fullName>JUNCTION_TAG_SETTING_FIELD_HELPTEXT</fullName>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>helptext for Junction Object  tag setting combobox</shortDescription>
+        <value>Choose the field on the junction Object that stores the Id of the Tag Settings Object (e.g. Tag_Settings__c)</value>
+    </labels>
+    <labels>
+        <fullName>JUNCTION_TARGET_FIELD</fullName>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>comboBoxLabel</shortDescription>
+        <value>Junction&apos;s Target Field</value>
+    </labels>
+    <labels>
+        <fullName>JUNCTION_TARGET_FIELD_HELPTEXT</fullName>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>helptext for Junction Object  target field combobox</shortDescription>
+        <value>Choose the field on the junction Object that stores the Id of the Target Object (e.g. Account__c)</value>
+    </labels>
+    <labels>
+        <fullName>JunctionObjectRecordCreatedError</fullName>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>JunctionObjectRecordCreatedError</shortDescription>
+        <value>Something Went Wrong!</value>
+    </labels>
+    <labels>
+        <fullName>JunctionObjectRecordCreatedToastTitle</fullName>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>JunctionObjectRecordCreatedToastTitle</shortDescription>
+        <value>Record Created</value>
+    </labels>
+    <labels>
+        <fullName>OPERATOR</fullName>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>OPERATOR</shortDescription>
+        <value>Operator</value>
+    </labels>
+    <labels>
+        <fullName>PARENT_OBJECT_TYPE_LABEL</fullName>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>parent object type</shortDescription>
+        <value>Catalog</value>
+    </labels>
+    <labels>
+        <fullName>SELECT_CATALOG_OBJECT</fullName>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>Text field to store the API name of Object that is source catalog for TagAway</shortDescription>
+        <value>Catalog Object</value>
+    </labels>
+    <labels>
+        <fullName>SELECT_JUNCTION_OBJECT</fullName>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>comboBoxLabel</shortDescription>
+        <value>Junction Object</value>
+    </labels>
+    <labels>
+        <fullName>SELECT_JUNCTION_OBJECT_HELPTEXT</fullName>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>helptext for Junction Object combobox</shortDescription>
+        <value>Choose the junction Object between Catalog and Target (e.g. Connector__c)</value>
+    </labels>
+    <labels>
+        <fullName>SELECT_TARGET_OBJECT</fullName>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>Text field to store the API name of Object to be tagged</shortDescription>
+        <value>Target Object</value>
+    </labels>
+    <labels>
+        <fullName>TAG_SETTING_RECORD_ID</fullName>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>TAG SETTING RECORD ID</shortDescription>
+        <value>Tag Setting Record Id</value>
+    </labels>
+    <labels>
+        <fullName>TARGET_HEADER_LABEL</fullName>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>The header for the TagAway Setup component on the Target object</shortDescription>
+        <value>Target Header Label</value>
+    </labels>
+    <labels>
+        <fullName>TARGET_OBJECT</fullName>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>TARGET OBJECT</shortDescription>
+        <value>Target Object</value>
+    </labels>
+    <labels>
+        <fullName>TARGET_OBJECT_DISPLAY_FIELD</fullName>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>Target Object Display Field</shortDescription>
+        <value>Target Object Display Field</value>
+    </labels>
+    <labels>
+        <fullName>TARGET_OBJECT_FIELD</fullName>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>TARGET OBJECT FIELD</shortDescription>
+        <value>Target Object Field</value>
+    </labels>
+    <labels>
+        <fullName>TARGET_OBJECT_TEXT</fullName>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>TARGET OBJECT TEXT</shortDescription>
+        <value>API name of the object that is the source target for TagAway (e.g. Account)</value>
+    </labels>
+    <labels>
+        <fullName>TARGET_TOGGLE</fullName>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>target toggle</shortDescription>
+        <value>Are all Target Object records available for tagging?</value>
+    </labels>
+    <labels>
+        <fullName>WHERE_CONDITION</fullName>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>WHERE CONDITION</shortDescription>
+        <value>WHERE</value>
+    </labels>
+    <labels>    
+        <fullName>DISPLAY_FIELD_NULL</fullName>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>Display field selected for in tagSetting is Null</shortDescription>
+        <value>(Display Field Is Null)</value>
+    </labels>
+</CustomLabels>

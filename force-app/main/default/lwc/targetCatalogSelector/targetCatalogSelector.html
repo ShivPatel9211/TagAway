@@ -1,0 +1,10 @@
+<template>
+    <div class="slds-grid slds-gutters">
+        <div class="slds-col slds-size_1-of-2">
+            <lightning-combobox dropdown-alignment="auto"  name = "Catalog Object" label={label.CATALOG_OBJECT} field-level-help={label.CATALOG_OBJECT_HELP_TEXT} value={selectedCatalogObjectValue}  options={catalogObjectOption} onchange={handleTargetCatalogChange}></lightning-combobox>
+        </div>
+        <div class="slds-col slds-size_1-of-2">
+            <lightning-combobox dropdown-alignment="auto" name ="Target Object" label={label.TARGET_OBJECT} field-level-help={label.CATALOG_OBJECT_HELP_TEXT} value={selectedTargetObjectValue}  options={targetObjectOption} onchange={handleTargetCatalogChange}></lightning-combobox>
+        </div>
+    </div>
+</template>

@@ -1,0 +1,25 @@
+<template>
+    <lightning-input type="search" label={headerName} onfocus={handleFocus} onchange={handleSearch}></lightning-input>
+    <div class="slds-form-element__control slds-input-has-icon slds-input-has-icon slds-input-has-icon_left-right slds-m-top_x-small" role="none">
+        <template for:each={taggedList} for:item="element">
+            <span key={element.recordId}>
+                <lightning-pill style="cursor: pointer;" onclick={handleNavigation} label={element.selectedFieldName} name={element.recordId} data-item={element.selectedFieldName}
+                    onremove={handleRemoveTaggedRecord}>
+                    <lightning-icon name={element.recordId} data-item={element.recordId} icon-name="standard:account" alternative-text="Account" title="Account"></lightning-icon>
+                </lightning-pill>
+            </span>
+        </template>                     
+    </div>
+    <template lwc:if={displayCheckbox}>
+        <div class="checkbox">
+            <div class="slds-scrollable_y" style="max-height: 15em;width:100%" >
+            <lightning-checkbox-group name="Checkbox Group" options={options} 
+               value={selectedCheckbox}  onchange={handleChange}></lightning-checkbox-group>
+            </div>
+            <lightning-button variant="success" label="Add Selected" onclick={handleAddSelected} 
+            class="slds-m-left_x-small"></lightning-button>
+            <lightning-button variant="Destructive" label="Clear" onclick={handleClear}
+                class="slds-m-left_x-small"></lightning-button>
+        </div>
+    </template>
+</template>

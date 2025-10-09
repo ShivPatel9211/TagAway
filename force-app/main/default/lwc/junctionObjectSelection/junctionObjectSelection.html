@@ -1,0 +1,27 @@
+<template>
+    <lightning-card class="slds-p-horizontal_x-medium">
+        <div class="slds-p-horizontal_x-medium">
+            <div class="slds-grid slds-gutters">
+                <div class="slds-col slds-size_6-of-12">
+                    <label class="slds-form-element__label" for="#combobox-id">{label.SELECT_JUNCTION_OBJECT}</label>
+                    <lightning-helptext class="slds-form-element__icon" content={label.SELECT_JUNCTION_OBJECT_HELPTEXT}></lightning-helptext>
+                    <lightning-combobox dropdown-alignment="auto" id="combobox-id" name="junctionObject" value={selectedJunctionObject} options={options} onchange={handleJunctionObjectChange}></lightning-combobox>
+                    <label class="slds-form-element__label" for="combobox-id">{label.JUNCTION_CATALOG_FIELD}</label>
+                    <lightning-helptext class="slds-form-element__icon" content={label.JUNCTION_CATALOG_FIELD_HELPTEXT}></lightning-helptext>
+                    <lightning-combobox dropdown-alignment="auto" name="catalogField" value={selectedCatalogField} options={objectFieldList} onchange={handleCatalogChange}></lightning-combobox>
+                    <label class="slds-form-element__label" for="combobox-id">{label.JUNCTION_TAG_DATE_FIELD}</label>
+                    <lightning-helptext class="slds-form-element__icon" content={label.JUNCTION_TAG_DATE_FIELD_HELPTEXT}></lightning-helptext>
+                    <lightning-combobox dropdown-alignment="auto" name="tagDate" value={selectedTagDateField} options={objectFieldList} onchange={handleTagDateChange}></lightning-combobox>
+                </div>
+                <div class="slds-col slds-size_6-of-12">
+                    <label class="slds-form-element__label" for="combobox-id">{label.JUNCTION_TAG_SETTING_FIELD}</label>
+                    <lightning-helptext class="slds-form-element__icon" content={label.JUNCTION_TAG_SETTING_FIELD_HELPTEXT}></lightning-helptext>
+                    <lightning-combobox dropdown-alignment="auto" name="tagSetting" value={selectedTagSettingField} options={objectFieldList} onchange={handleTagSettingChange}></lightning-combobox>
+                    <label class="slds-form-element__label" for="combobox-id">{label.JUNCTION_TARGET_FIELD}</label>
+                    <lightning-helptext class="slds-form-element__icon" content={label.JUNCTION_TARGET_FIELD_HELPTEXT}></lightning-helptext>
+                    <lightning-combobox dropdown-alignment="auto" name="targetField" value={selectedTargetField} options={objectFieldList} onchange={handleTargetChange}></lightning-combobox>
+                </div>
+            </div>
+        </div>
+    </lightning-card>
+</template>

@@ -1,0 +1,9 @@
+.slds-form-element {
+    margin-top: -16px;
+}
+.slds-form-element__label {
+    margin-top: 16px;
+}
+.slds-form-element__icon {
+    margin-top: 12px;
+}
